@@ -91,3 +91,21 @@ const characters = [
   "?",
   "/",
 ];
+// selecting the elements from html
+const btn = document.querySelector("#btn");
+let pass = document.getElementById("password");
+// generate a new password at every click
+function GeneratePassword() {
+  let password = "";
+  // repeat 15 times one character on every step
+  for (let i = 0; i < 15; i++) {
+    // pick a random position from the array.
+    const index = Math.floor(Math.random() * characters.length);
+    // add the chosen character to the end of the password
+    password += characters[index];
+  }
+  // show the password on the page.
+  pass.textContent = password;
+}
+// we link the button to function
+btn.addEventListener("click", GeneratePassword);
