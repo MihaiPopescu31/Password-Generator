@@ -1,5 +1,7 @@
 # Password Generator
 
+![Password Generator screenshot](generator.png)
+
 A simple web app that generates a random password with one click.
 
 ## Features
